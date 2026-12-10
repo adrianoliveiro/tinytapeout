@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-The project bounces a few copies of the image and it has a 20 percent chance to replicate up to a maximum.
+A smiley face with a red splat bounces around a VGA screen with gravity. Each floor bounce has a random strength.
 
 ## How to test
 
-Run the project and it will automatically display the image and start to bounce
+Connect a VGA display and reset. The face starts bouncing. Hold ui[0] for the strongest bounce.
 
 ## External hardware
 
