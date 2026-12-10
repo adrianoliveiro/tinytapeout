@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The project bounces a few copies of the image and it has a 20 percent chance to replicate up to a maximum.
 
 ## How to test
 
-Explain how to use your project
+Run the project and it will automatically display the image and start to bounce
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Just written for VGA - verified using VGA Playground.
